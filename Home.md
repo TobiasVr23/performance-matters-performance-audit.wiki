@@ -4,6 +4,7 @@ Voor deze audit test ik de website van gemeente Amsterdam: https://www.amsterdam
 Dit zijn de resultaten: https://pagespeed.web.dev/analysis/https-www-amsterdam-nl/xfu5f6w73e?form_factor=mobile
 <br>
 ## Aanbevelingen
+Deze aanbevelingen zijn allemaal op mobile, op desktop was de audit vrijwel helemaal in orde.
 <li> Largest Contentful Paint (LCP): Verwijder de ongebruikte JavaScript code.
 <li> Cumulative Layout Shift (CLS): Afbeeldingselementen hebben geen expliciete width en height.
 <li> First Contentful Paint (FCP): Beperk de ongebruikte CSS.
@@ -15,4 +16,5 @@ Dit zijn de resultaten: https://pagespeed.web.dev/analysis/https-www-amsterdam-n
 <li> Zorg dat tekst zichtbaar blijft tijdens het laden van weblettertypen
 <li> Verwijder document.write()
 <li> Afbeeldingselementen hebben geen expliciete width en height.</li>
+
 
